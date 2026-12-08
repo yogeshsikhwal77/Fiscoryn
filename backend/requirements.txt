@@ -1,0 +1,12 @@
+# API framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Testing
+pytest
+httpx
+
+# Code quality
+ruff
