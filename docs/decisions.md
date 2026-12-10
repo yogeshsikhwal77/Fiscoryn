@@ -44,3 +44,24 @@
   and resolved versions in requirements-lock.txt.
 - Reason: Reproducible environments and clear dependency ownership.
 - Trade-off: Both files require maintenance.
+
+
+## ADR-006: API Versioning and Routing
+
+- Date: 2026-12-11
+- Status: Accepted
+- Decision: Use FastAPI APIRouter with the /api/v1 prefix.
+- Reason: Maintain modular routing and versioned API contracts.
+- Alternative: Register every endpoint directly in main.py.
+- Trade-off: Additional router registration is required.
+- Exception: Application-level health checks remain unversioned.
+
+## ADR-007: Python Import Convention
+
+- Date: 2026-12-11
+- Status: Accepted
+- Decision: Execute Python commands from the repository root
+  using backend.app and intelligence imports.
+- Reason: Maintain consistent imports across project modules.
+- Alternative: Execute the backend from its own directory.
+- Trade-off: Startup commands must follow the root-based convention.

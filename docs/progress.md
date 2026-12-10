@@ -76,3 +76,84 @@ Ready for Day 01.
 Day 01 — Architecture and FastAPI Setup.
 
 ---
+
+## Day 01 — Architecture and FastAPI Setup
+
+**Date:** December 9–11, 2026
+**Status:** Implementation completed; final verification pending
+**Planned Duration:** 3 hours
+**Actual Time Spent:** Not recorded
+
+### Concepts Learned
+
+- HTTP methods and status codes.
+- Request-to-response lifecycle.
+- FastAPI, Uvicorn and ASGI.
+- Pydantic models and input validation.
+- Modular monolith vs microservices.
+- OpenAPI, Swagger UI and ReDoc.
+- API versioning and automated testing.
+
+### Implementation Completed
+
+- Initialized FastAPI application.
+- Registered versioned API router.
+- Implemented GET /health.
+- Implemented POST /api/v1/sample.
+- Added Decimal-based monetary input validation.
+- Configured automatic API documentation.
+- Created automated API tests.
+
+### Files Created or Modified
+
+- backend/app/main.py
+- backend/app/api/v1/router.py
+- tests/api/test_endpoints.py
+- docs/architecture.md
+- docs/decisions.md
+- docs/progress.md
+- README.md
+
+### Independent Practice
+
+- Independently implemented the health endpoint.
+- Verified HTTP 200 and JSON response using curl.
+
+### Testing Results
+
+- Total tests: 17
+- Passed: 17
+- Failed: 0
+- Warnings: 1
+- Execution time: 1.30 seconds
+- Ruff linting: Passed
+- Health endpoint: HTTP 200
+- Invalid input: HTTP 422
+- Unknown route: HTTP 404
+- OpenAPI schema: Passed
+
+### Known Issues
+
+Starlette TestClient reports a deprecation warning
+for httpx and recommends httpx2.
+
+All tests currently pass. Dependency migration requires
+compatibility verification.
+
+### Technical Decisions
+
+- Preserve modular monolith architecture.
+- Use /api/v1 for versioned APIs.
+- Keep /health outside the versioned router.
+- Use repository-root Python imports.
+- Use Decimal for monetary inputs.
+
+### Pending and Carry-over Tasks
+
+- README startup instructions deferred until Day 18.
+- Fresh-clone verification using README instructions pending.
+- TestClient dependency deprecation warning requires review.
+
+### Git Commit
+
+Pending.
